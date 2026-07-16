@@ -1,0 +1,15 @@
+README.md
+setup.py
+DataProcessor.egg-info/PKG-INFO
+DataProcessor.egg-info/SOURCES.txt
+DataProcessor.egg-info/dependency_links.txt
+DataProcessor.egg-info/top_level.txt
+mypackage/__init__.py
+mypackage/config.py
+mypackage/core/__init__.py
+mypackage/core/engine.py
+mypackage/core/utils.py
+mypackage/io/__init__.py
+mypackage/io/init_path.py
+mypackage/io/reader.py
+mypackage/io/writer.py

@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: DataProcessor
+Version: 0.1.0
+Summary: 合并相同列名的csv文件
+Author: Liu Run
+Author-email: 3342114911@qq.com
+Requires-Python: >=3.6
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-python
+Dynamic: summary
